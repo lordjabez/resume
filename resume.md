@@ -9,7 +9,7 @@ jud.neer@gmail.com | +1 937-902-7765 | San Diego, California, USA | he/him
 
 Technologist building systems and organizations that promote human flourishing. Public sector leader for 25 years selling and delivering policy-forward solutions for diverse government agencies including defense, elections, unemployment, wage and hour enforcement, and workforce development. Experienced generalist across sales, product management, software engineering, cloud architecture, artificial intelligence, and technical leadership. Familiar with government procurement and complex buying cycles.
 
-Writer on the intersection of technology and humanity at [Making of Things](https://makingofthings.com). Developer of numerous open source thingamabobs on [GitHub](https://github.com/lordjabez), some with the assistance of Claude Code. Avid runner, amateur musician, and owner of every iteration of the Raspberry Pi.
+Writer on the intersection of technology and humanity at [Making of Things](https://makingofthings.com). Developer of numerous open source thingamabobs on [GitHub](https://github.com/lordjabez), some with the assistance of coding agents. Avid runner, amateur musician, and owner of every iteration of the Raspberry Pi.
 
 
 ## Career Experience
@@ -18,7 +18,7 @@ Writer on the intersection of technology and humanity at [Making of Things](http
 _October 2025 – Present_
 
 - Created a new outcome-focused business vertical whose charter is to help US federal, state, and local governments achieve their workforce modernization policy goals, both for internal agency staff and the general public
-- Invented novel uses of LLMs such as Claude and Gemini to safely enhance government operations and service delivery, maximize staff effectiveness, reduce cost, and ultimately improve constituent lives
+- Invented novel uses of LLMs and agentic workflows to safely enhance government operations and service delivery, match employers and jobseekers, maximize staff effectiveness, reduce cost, and ultimately improve constituent lives
 - Developed a $50M sales pipeline through customer-facing relationship-building alongside account executives, prototype development, thought leadership, and technical RFP response writing
 - Piloted an agentic AI teaming model that accelerated business value, streamlined communication, automated customer requirements refinement and code writing, built repeatable patterns for future projects, and doubled project profitability
 
@@ -100,7 +100,7 @@ _September 2016 – April 2019_
 
 ## Skills and Competencies
 
-- **AI/ML**: Anthropic Claude, Amazon Bedrock, Google Gemini, Microsoft Azure AI, Agentic Workflows, MCP, RAG
+- **AI/ML**: Anthropic Claude, Amazon Bedrock, Google Gemini, Microsoft Azure AI, OpenAI Codex, MCP, RAG
 - **Coding**: Python, Node.js, JavaScript, TypeScript, Java, C, C++, C#, .NET, Perl, Bash, LaTeX
 - **Infrastructure**: AWS, GCP, GovCloud, Networking, Docker, Kubernetes, Helm, Terraform, CDK, Linux, MacOS
 - **Data**: MySQL, PostgreSQL, MongoDB, Cassandra, Elasticsearch, BigQuery, Pandas, NumPy, Data Lakes
